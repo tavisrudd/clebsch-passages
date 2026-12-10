@@ -1,5 +1,5 @@
 {
-  "content_sha256": "6c05cba02053f391e7780f196d28707f4c144c5e1c7a7f42122bd3f9873b26fb",
+  "content_sha256": "884d39883b0ad7e4e0c0be161a07ffb150dd3ddb53c8622898c8eb915f901681",
   "excluded_path_count": 0,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -62,7 +62,7 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "ec0a7a382417001914566fffab0be09429856645d66991c128709a98df3eaa4b",
+      "sha256": "b7494d40b33c7b0d0966a0e975f0c90a9200be77421d515440b3b3c9448632e3",
       "source_blob": null
     },
     {
@@ -75,13 +75,13 @@
       "source_blob": "306144cd1721e46bc2af235e485ac8039d4031d5"
     },
     {
-      "bytes": 281574,
+      "bytes": 283395,
       "mode": "100644",
       "path": "clebsch_passages.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "44ae82888e2a9c6b25109956b095afba4964810ceb9fb64e5612876bc59dac56",
-      "source_blob": "4f8b63b802904c62d5e664638090a29bc59f2679"
+      "sha256": "f7b02c926f0c835aceb792cba11b05fa49bca7fe467fffa0b2d1f78a42713346",
+      "source_blob": "d1fe3405f29b77d95b2042866af34ac5f5a6205a"
     },
     {
       "bytes": 4358,
@@ -210,13 +210,13 @@
       "source_blob": "8f93105b85dea84b17267c806d940efcf451ae8b"
     },
     {
-      "bytes": 2618,
+      "bytes": 3473,
       "mode": "100644",
       "path": "sections/09-programme-coda.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "d9deca1a06ad80e9cff3e089125813e2025933987ad7a5411f997e2599191e8b",
-      "source_blob": "ed242ffcf2718f7df8a780e7bf506591e66444ad"
+      "sha256": "df783c932381ef0a6b21bb8b2114710fb285841cecf6896ec43bbcfa0406e090",
+      "source_blob": "eda3a9fef538a0c41b27a4bb3f9c7582bf5b98a1"
     },
     {
       "bytes": 8173,
