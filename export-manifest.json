@@ -1,5 +1,5 @@
 {
-  "content_sha256": "2548b5dcaea5a061730e5fcf494a583aa31537b98dc797edba9dec64c9a6c978",
+  "content_sha256": "d9e44562baac77f4f942d240f842e6515dbaf4f24d8a4cbb21d03e3c8940298d",
   "excluded_path_count": 0,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -62,7 +62,7 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "758c99c883344c48910198e3acf8de41ff8ae3b3cc424c5bedfeec43a81ff50f",
+      "sha256": "9511fde2aecc77348c54c24c7ea8fb29fa55ac3455192f353b14af5e79043732",
       "source_blob": null
     },
     {
@@ -640,76 +640,76 @@
       "source_blob": "a677df34b4c6ca13002d1375e14cb40fee95d5a7"
     },
     {
-      "bytes": 102048,
+      "bytes": 101981,
       "mode": "100644",
       "path": "visual_proof/guide.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "13ecccbfd15ce77920c5f3d6a1fe16bce15d70262fbcc97b92bf2357858f1f97",
-      "source_blob": "1b8064c7a429beaccf724a079b837b5dd0f9f64d"
+      "sha256": "59abd34dd6cfe5f3eb645599b6a43b109d0fdc082dababe43352187ce9e69fb8",
+      "source_blob": "27545ddd24fa38e62df283e5c4a1fad40866c08e"
     },
     {
-      "bytes": 281181,
+      "bytes": 281599,
       "mode": "100644",
       "path": "visual_proof/pages/page-1.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "ee03d874d8132b488448d98de5af485b3110af52a5dc20efc0958d2d02fdead6",
-      "source_blob": "dad61bb4c82acfe124646c4abf4ddfd057d2b01f"
+      "sha256": "62ddf01d01b13092d570624a810e6c990c9f4b01aadd4f3195e7a326b9f55ec5",
+      "source_blob": "b81ab469a4c1300a468f49df4d0e762803c3fe03"
     },
     {
-      "bytes": 357380,
+      "bytes": 355609,
       "mode": "100644",
       "path": "visual_proof/pages/page-2.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "16f58f0d3a04806e282402769c10538a458f3c2ffb8e62d166f32af87c71cf12",
-      "source_blob": "b0ba3f0c5812bd84243068c8128c839d6f74331e"
+      "sha256": "5c0ae4355dedd886b73ff11bcf8daad1f2b330ec696af206af53165daf73e2e6",
+      "source_blob": "4b587ea368cf909025c18ade1342ab701562723a"
     },
     {
-      "bytes": 372130,
+      "bytes": 373520,
       "mode": "100644",
       "path": "visual_proof/pages/page-3.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "94f9b90f2fd37d9ba58da3bd05df323d470305d4fc854ba3622dd860f5f69b76",
-      "source_blob": "2544f9d81146945a1f3836596c87c913a63c6df8"
+      "sha256": "3979ce90bfbb36c1892eea12ecbd9c8f6a4d614b421330774ae656d938d05f03",
+      "source_blob": "8ad279ddae2c82e53b22f48584aa3e8af097367c"
     },
     {
-      "bytes": 392162,
+      "bytes": 392446,
       "mode": "100644",
       "path": "visual_proof/pages/page-4.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "7d9c54ef420732c0a044a4b8dac7730ec1b3a104ba651b0c85808fab664612a2",
-      "source_blob": "fff127bfc78ed378e392cd3a092686d704ab696d"
+      "sha256": "e8bf7ebf8c2b4b4fe3f9cd910b94d81117e86d552201a24e4aa0416b94a94458",
+      "source_blob": "456a6ef38b17062dd2f0c82599eb41664363e2b5"
     },
     {
-      "bytes": 326377,
+      "bytes": 327279,
       "mode": "100644",
       "path": "visual_proof/pages/page-5.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "c712dc0ed8b09fb47e89ce79d1cd9fcfb76e1b22696901d5fafe862968e608f6",
-      "source_blob": "ab2f356191c54364905d39e42c9e74f78a9a6cc5"
+      "sha256": "106c4b65c428c5ce9a0f37a2ce366c0d5901a07c6b6c1a63445bae92a76d4da9",
+      "source_blob": "e096c2fc85e3e7f63df9ad8ec03d39b7adf508ff"
     },
     {
-      "bytes": 343869,
+      "bytes": 345382,
       "mode": "100644",
       "path": "visual_proof/pages/page-6.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "ead5fb1df2408057a2c9a9fe943200e1478cb48512dfe6cdffd026bda868131d",
-      "source_blob": "5f3dfda640ef2eb2366a55aaae9a749c04bc0706"
+      "sha256": "60344e319eb7666258151f516c151a9ad68c3d33e6f7663198b8c3429f23b46d",
+      "source_blob": "1fb2eb8222578baa44c6154a0ff30651b0b0c1e4"
     },
     {
-      "bytes": 330115,
+      "bytes": 330321,
       "mode": "100644",
       "path": "visual_proof/pages/page-7.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "876c23fd801a5d4f51bb32f4d2bb139b8c273c27e1bc0cbeb82869558ed0d188",
-      "source_blob": "986ea8d3a88d4f04cddabf49a265864508cb7bc7"
+      "sha256": "d8ac72745e073e9456788e1ad2756d9dd36dd4897016da892ff7d1c3432ef1b4",
+      "source_blob": "38fe4366e5a14810d21250d6f90c597c74f904f8"
     }
   ],
   "github": "tavisrudd/clebsch-passages",
