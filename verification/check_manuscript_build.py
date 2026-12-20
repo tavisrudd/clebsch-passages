@@ -30,6 +30,7 @@ producer string and font subset tags, are fixed. Invoke through
 from __future__ import annotations
 
 import argparse
+import hashlib
 import os
 import re
 import shutil
@@ -41,7 +42,8 @@ from pathlib import Path
 PAPER = Path(__file__).resolve().parents[1]
 SOURCE = "clebsch_passages.tex"
 TRACKED_PDF = PAPER / "clebsch_passages.pdf"
-EXPECTED_PAGES = 39
+EVIDENCE_MANIFEST = PAPER / "verification" / "SHA256SUMS"
+EXPECTED_PAGES = 38
 # 2026-01-01T00:00:00Z. Fixed so that independent builds of one source agree.
 DETERMINISTIC_EPOCH = "1767225600"
 
@@ -64,9 +66,34 @@ def deterministic_environment() -> dict[str, str]:
     return environment
 
 
+def check_evidence_hash() -> None:
+    """Require the paper to print the hash of an evidence manifest that holds."""
+    for line in EVIDENCE_MANIFEST.read_text(encoding="utf-8").splitlines():
+        recorded, name = line.split(maxsplit=1)
+        if Path(name).suffix in {".tex", ".pdf", ".bib"}:
+            fail(f"the evidence manifest lists a manuscript file: {name}")
+        path = PAPER / name
+        if not path.is_file():
+            fail(f"evidence file is missing: {name}")
+        if hashlib.sha256(path.read_bytes()).hexdigest() != recorded:
+            fail(f"{name} differs from the evidence manifest")
+    expected = hashlib.sha256(EVIDENCE_MANIFEST.read_bytes()).hexdigest()
+    printed = [
+        value
+        for source in [PAPER / SOURCE, *sorted((PAPER / "sections").glob("*.tex"))]
+        for value in re.findall(
+            r"\\texttt\{([0-9a-f]{64})\}", source.read_text(encoding="utf-8")
+        )
+    ]
+    if printed != [expected]:
+        fail(f"the paper prints {printed}, but the evidence manifest is {expected}")
+
+
 def build_pdf(build_root: Path) -> bytes:
     """Build the manuscript from a clean copy of the tracked source."""
     shutil.copy2(PAPER / SOURCE, build_root / SOURCE)
+    shutil.copy2(PAPER / "clebsch-series-coda.tex", build_root / "clebsch-series-coda.tex")
+    shutil.copy2(PAPER / "reader-annotations.tex", build_root / "reader-annotations.tex")
     shutil.copytree(PAPER / "sections", build_root / "sections")
     for extra in PAPER.glob("*.bib"):
         shutil.copy2(extra, build_root / extra.name)
@@ -107,6 +134,7 @@ def main() -> int:
     )
     args = parser.parse_args()
 
+    check_evidence_hash()
     with tempfile.TemporaryDirectory(prefix="clebsch-passages-build-") as scratch:
         rebuilt = build_pdf(Path(scratch))
 

@@ -57,7 +57,7 @@ We equip \(\mathcal H_6\) with the normalized spherical inner product
 \]
 
 \begin{theorem}[Degree-six harmonic restriction]
-\label{thm:harmonic-main}
+\label{thm:harmonic-main}\uses{eq:face-axis-labels, thm:marked-sheet-comparison}
 Let \(u_{ij}\), \(1\leq i<j\leq5\), be the explicitly labelled unit axes
 through opposite icosahedral faces in \eqref{eq:face-axis-labels}, and set
 \[
@@ -73,7 +73,7 @@ The spherical cubic on this copy is
 \]
 \end{theorem}
 
-\subsection{Proof of Theorem~\ref{thm:harmonic-main}}
+\subsection{Proof of Theorem~\ref{thm:harmonic-main}}\label{sec:harmonic-proof}\ReaderPartOf{thm:harmonic-main}
 
 Let \(A\) be the Petersen adjacency matrix in the labeling
 \eqref{eq:face-axis-labels}.  Direct evaluation gives the reproducing-kernel
@@ -168,6 +168,7 @@ gives
 \]
 which proves the coefficient in Theorem~\ref{thm:harmonic-main}.  This one
 normalization value follows by expanding \(P_6\) and applying
+\ReaderScope{par:spherical-monomials}{Spherical monomial moments}%
 \[
  \frac1{4\pi}\int_{S^2}
  \omega_1^{2a}\omega_2^{2b}\omega_3^{2c}\,d\omega
@@ -176,6 +177,7 @@ normalization value follows by expanding \(P_6\) and applying
  {(2a+2b+2c+1)!!};
 \]
 monomials with an odd exponent integrate to zero.
+\ReaderScopeEnd %
 
 \smallskip
 \noindent\emph{The Gaunt factorization.}\par
@@ -202,7 +204,7 @@ this series; the coincidence of the two elevens is accidental.  In the quadratic
 eigenvalue on \(V_4\), and the factor \(13\) in \(1053=13\cdot81\) is
 \(\dim\mathcal H_6\).
 
-\begin{remark}
+\begin{remark}[Bond-order invariant]\label{rem:bond-order}
 In the orthonormal Condon--Shortley convention, write
 \(F=\sum_{m=-6}^6q_{6m}Y_{6m}\) and
 \[
@@ -229,4 +231,4 @@ exact restriction in that standard language:
 Here \(3553=46189/13\) and \(4563=27\cdot13^2\); both are forced by
 converting the universal Gaunt factor from the normalized spherical inner
 product to the standard Condon--Shortley convention.
-\end{remark}
+\end{remark}\uses{thm:harmonic-main}\ReaderCites{SNR1981, SNR1983, DLMF}

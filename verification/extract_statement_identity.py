@@ -65,9 +65,11 @@ def extract(main: Path) -> dict[str, object]:
             else:
                 active_lines.append(line)
 
-            if line.rstrip("\n") != rf"\end{{{active_environment}}}":
+            closing = rf"\end{{{active_environment}}}"
+            if not line.startswith(closing):
                 continue
-            tex = "".join(active_lines).rstrip("\n")
+            # Reader links after the closing delimiter are outside the statement.
+            tex = "".join(active_lines[:-1]) + closing
             labels = LABEL_RE.findall(tex)
             if len(labels) != 1:
                 raise ValueError(

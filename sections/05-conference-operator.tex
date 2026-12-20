@@ -119,6 +119,7 @@ the sign of its diagonal, and it is not legitimate to switch the matrix while
 holding the old Hodge convention fixed.  Figure~\ref{fig:four-cubic-shadows}
 separates the four normalized formulas from their classical consequences.
 
+\ReaderFigure{Four constructions of the same marked cubic: the triangle-product cubic, the middle exterior power, the commutator Pfaffian and the oriented spectral-block determinant. They agree, and give the six outer coordinates. From these, arrows lead to the Segre cubic and, by centering, to the Segre–Igusa polar map. A section of the Segre cubic is the diagonal Clebsch cubic.}%
 \begin{figure}[t]
 \centering
 \begin{tikzpicture}[
@@ -249,7 +250,7 @@ satisfy
 \]
 Thus \(W\) is the Segre--Igusa polar map.
 \end{enumerate}
-\end{theorem}
+\end{theorem}\uses{tab:outer-coefficient-words, sec:exchanger-negation}\ReaderCites{HMSVOuter}\ReaderPlate{3}
 
 \begin{proof}
 The tight-frame argument in Section~\ref{sec:marked-sheet-transport} gives
@@ -315,6 +316,7 @@ van der Geer.  Here the determinant identity in the theorem identifies that
 polar vector with the centered commutator determinants.
 \end{proof}
 
+\ReaderScope{par:recognition}{the triangle--Pfaffian recognition theorem}%
 \begin{theorem}[Triangle--Pfaffian recognition]
 \label{thm:triangle-pfaffian-recognition}
 Let \(A=(a_{ij})\) be real symmetric of even order \(n\geq4\), with zero
@@ -333,7 +335,7 @@ If the off-diagonal entries also have a common absolute value, then, up to scale
 and relabelling, \(A\) is the pentagon conference matrix; conversely
 \(\Phi_A=\pm4\mathcal T_A\); relative to an orientation of the signed label space,
 the sign is that space's two-valued orientation character.
-\end{theorem}
+\end{theorem}\uses{thm:operator-shadows}\ReaderCites{BeauvilleDeterminantal, TanturriPfaffian, HuangOeding}
 
 \begin{proof}
 Equality of degrees forces \(n/2=3\).  Since
@@ -376,14 +378,15 @@ proportionality of the two cubics forces the order and the scalar square,
 with the order-six nondegeneracy form in
 Proposition~\ref{prop:nonsingular-complementary-minors}.  We have not located
 either statement in the bounded audit documented with the distributed source
-archive, whose scope and access gaps are summarized in
-Section~\ref{sec:verification}; to our knowledge neither appears in the
+archive (Appendix~\ref{sec:verification}); to our knowledge neither appears in the
 Pfaffian-commutator, compound-minor, determinantal-representation,
 conference-matrix, tight-frame, or maximal-determinant design literature.
 Greaves and Suda's two-valued fourth-order spectrum, used in
 Section~\ref{sec:reconstruct-signing}, concerns principal \(4\times4\)
 minors, not these complementary \(3\times3\) minors.
+\ReaderScopeEnd
 
+\ReaderScope{par:rigidity}{the rigidity at the conference representative}%
 \paragraph{Rigidity of the equality.}
 Let \(W\) be the fifteen-dimensional space of real symmetric order-six matrices
 with zero diagonal, coordinatized by the entries \(a_{ij}\), and for a
@@ -406,7 +409,7 @@ The twenty functions \(F_S=h_S-4\tau_S\) have Jacobian of rank fourteen at
 \(X_{+1}\) is therefore exactly that line, and the same holds for
 \(h_S+4\tau_S\) near every odd signed-permutation image of \(C\), the
 representatives that reverse the orientation of the signed label space.
-\end{theorem}
+\end{theorem}\uses{sec:exchanger-negation, tab:reduced-jacobian}
 
 \begin{proof}
 Euler's relation gives \(\mathrm dF_S(C)[C]=3F_S(C)=0\), so the kernel contains
@@ -488,7 +491,9 @@ submanifolds, one inside the other through \(C\), coincide near \(C\), so all
 three sets do.  An odd signed permutation negates \(h_S\) and fixes
 \(\tau_S\), carrying the whole argument to \(X_{-1}\).
 \end{proof}
+\ReaderScopeEnd
 
+\ReaderScope{par:module-form}{the module form of the rigidity}%
 The rigidity has a module form, which says what the equality does to the
 conference directions.  Write \(T\) for the tangent space at \(C\) to the locus
 \(\{A^2=\lambda I\}\).  Its dimension is forced rather than computed.  A real
@@ -541,16 +546,18 @@ Theorem~\ref{thm:conference-equality-rigidity} the Jacobian \(J\) is injective o
 \(\ker\mu\): the conference deformations annihilated by \(J\) are exactly
 the scalings.  This makes the conference count and the cubic count one
 statement about the four-dimensional constituent.
+\ReaderScopeEnd
 
 On the sign locus the cubic identity can be dropped altogether.
 
+\ReaderScope{par:nonsingular}{nonsingular complementary minors}%
 \begin{proposition}[Nonsingular complementary minors]
 \label{prop:nonsingular-complementary-minors}
 Let \(A\) be symmetric of order six with zero diagonal and every off-diagonal
 entry \(\pm1\).  Then \(A^2=5I\) if and only if \(\det A[S^c,S]\ne0\) for every
 \(3\)-subset \(S\), and in that case every one of those twenty determinants is
 \(\pm4\).
-\end{proposition}
+\end{proposition}\uses{eq:complementary-inner-product}
 
 \begin{proof}
 A \(3\times3\) matrix with entries \(\pm1\) has determinant \(0\) or \(\pm4\):
@@ -590,6 +597,7 @@ Conversely, if \(A^2=5I\) then \eqref{eq:complementary-inner-product} gives
 complementary block, so no such block has two equal or opposite rows and all
 twenty determinants are \(\pm4\).
 \end{proof}
+\ReaderScopeEnd
 
 This is where the magnitude of the factor \(4\) in
 Theorem~\ref{thm:triangle-pfaffian-recognition} comes from: a \(3\times3\)
@@ -669,7 +677,7 @@ where
 \]
 Hence the first exchange moment is universal, whereas the second is
 cut-independent exactly in the stated small orders.
-\end{theorem}
+\end{theorem}\ReaderCites{HaemersParsaeiMajd, MagsinoMixonParshall, JolliffeInclusion, GreavesSuda, GillespieTwoGraph, IntersectionMatrices}
 
 \begin{proof}
 Put \(Q=C/\sqrt q\) and \(L=[D_Y,Q]\).  The commutator anticommutes with
@@ -779,7 +787,7 @@ into 36 with \(c_Y=0\) and 90 with \(c_Y=1\).  The known design fixes this
 second-moment split without making the complete higher-order spectrum uniform.
 
 \subsection{Reconstructing the signing}
-\label{sec:reconstruct-signing}
+\label{sec:reconstruct-signing}\uses{eq:two-graph-parity}\ReaderCites{BrouwerVanMaldeghem}\ReaderPlate{4}
 The design still retains the full discrete signing, despite fixing only
 aggregate low moments.  Let
 \(\tau:\binom V3\to\mathbf F_2\) be a two-graph on a finite set \(V\), meaning
@@ -813,7 +821,7 @@ deterministically with at most twenty tests.  Each of those queries reads one
 bit, whether a single fourth-order principal minor equals \(-3\); the
 reconstruction consumes no minor value and no minor of any other order.
 One calibrated triangle product selects between \(C\) and \(-C\).
-\end{theorem}
+\end{theorem}\uses{eq:two-graph-parity, eq:aligned-pair-criterion, rem:six-point-witness}\ReaderCites{GreavesSuda, DammakGraphHypomorphy, PouzetHypergraphIsomorphy, PouzetHomogeneousTriples, AttasSpectralMonomorphy, BoussairiTwoGraphs}\ReaderPlate{5}
 
 \begin{proof}
 Fix \(r\in V\) and form a graph \(G_r\) on \(V\setminus\{r\}\), with \(ij\)
@@ -941,7 +949,7 @@ Both two-graphs have aligned family exactly
 complement.  So \(\mathcal A\) does not determine a two-graph on six points up
 to complement, and the hypothesis \(|V|\ge7\) of
 Theorem~\ref{thm:aligned-faithfulness} cannot be weakened.
-\end{remark}
+\end{remark}\ReaderPlate{6}
 
 \begin{remark}[What the query count is measured against]
 \label{rem:alignment-query-count}
@@ -1010,7 +1018,7 @@ decides one coherence bit per quartet of observed variables, up to
 That bit reports whether covariance minors vanish under a one-factor
 measurement model, not whether four triple signs cohere, so the two counts
 measure different work and are not compared here.
-\end{remark}
+\end{remark}\uses{thm:aligned-faithfulness}\ReaderCites{HoltzSturmfels, RisingKuleszaTaskar, BrunelUrschel, BrunelSignedDPP, KummerfeldRamsey}
 
 \smallskip
 \noindent\emph{The same statement in principal minors.}\par
@@ -1047,10 +1055,9 @@ The homogeneous-triple analysis of ordinary graphs
 away-from-anchor tests above remove its balanced-cut ambiguity.
 
 We have not located this sharp two-graph specialization in the bounded audit
-documented with the distributed source archive; the paper claims no priority
-for the general hypomorphy framework or the homogeneous-triple method.  The
-scope and access gaps of that audit are summarized in
-Section~\ref{sec:verification}.
+documented with the distributed source archive
+(Appendix~\ref{sec:verification}); the paper claims no priority
+for the general hypomorphy framework or the homogeneous-triple method.
 
 The neighboring framework is spectral monomorphy of principal submatrices
 \cite{AttasSpectralMonomorphy,BoussairiTwoGraphs}.  Here only the squared
@@ -1058,7 +1065,7 @@ spectrum is assumed constant.  We have not located the balanced
 singular-spectral classification above in that literature; the block identity,
 closed-walk expansion, inclusion rank, and aligned design are credited as
 indicated.  The bounded search scope is recorded with the distributed source
-archive and summarized in Section~\ref{sec:verification}.
+archive (Appendix~\ref{sec:verification}).
 
 This exchange invariant deliberately forgets signs: it sees \(A^2\), or
 equivalently \(RR^{\mathsf T}\).  The cubic stage above retains the

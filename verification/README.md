@@ -108,11 +108,13 @@ For aligned designs it checks the two-cut classifier by kernel decision and
 proves the third-point disambiguation, overlap consistency, signing transport,
 four-by-four determinant identity, and query polynomial symbolically.  The
 two bounds behind the triangle Ramsey equality on six labelled points, and the
-aligned anchor they produce, are kernel-checked and printed by the gate; the
-finite-set extension, the normalization from an arbitrary labelled two-graph,
-and the distinctness of the six anchor points from each other and from the
-root remain human inputs, as do the global Hitchin correspondences and
-face-axis addition theorem.  The normalized integral of every even homogeneous
+aligned anchor they produce, are kernel-checked and printed by the gate.  So are
+the extension of any two triples to a common seven-point restriction, the
+normalization from an arbitrary labelled two-graph, and the distinctness of the
+anchor points from each other and from the root: the theorem
+`exists_complementBit_of_alignedFamily_eq` covers every two-graph on a finite
+set of at least seven points.  The global Hitchin correspondences and the
+face-axis addition theorem remain human inputs.  The normalized integral of every even homogeneous
 polynomial on the two-sphere is now kernel checked through Gaussian moments and
 polar decomposition.
 `passages_source_closure.json` is the exact project-local transitive import
@@ -174,18 +176,20 @@ formalized at the level of the second moment, hence of the characteristic
 polynomial and of the eigenvalues with multiplicity; no separate statement about
 the spectrum read as a set is proved.
 
-The Ramsey exclusion
-behind exchange rigidity, the classical inputs to the aligned-design
-faithfulness argument, outer-family coherence, the oriented spectral-block determinant
-comparison, the identification of the six translates with the classical Joubert
-coordinates, and the Segre--Igusa polar map remain human proof boundaries.  The
-first of those is a boundary of the manuscript's *printed proof*, not a gap in
-the formal conclusion: the Lean closes the same rigidity statement by the swap
-descent and the whole-matrix fourth-trace pin, without the switching
-normalization or the Ramsey bound.  Until the manuscript is edited to print that
-route, the formal artifact certifies the theorem rather than the argument beside
-it.
-It is replayed against a checkout of the formal artifact with
+The gate also checks the coherence of the outer six-family, the identification
+of the six translates with the coloured-triangle coordinates, the Segre--Igusa
+polar map, and the spectral-block comparison in the form
+`Z = 10 s Pf (B - Bᵀ)`, where `B` is the block between the two eigenspaces and
+`s` is a square root of five.  Comparing that Pfaffian with the determinant of a
+three-by-three matrix in a chosen pair of orthonormal frames remains a human
+step.
+
+The printed proof of exchange rigidity uses a Ramsey exclusion that is not
+formalized.  Lean reaches the same conclusion by the swap descent and the
+whole-matrix fourth-trace pin, without the switching normalization or the Ramsey
+bound, so it certifies the theorem rather than the printed argument.
+
+The gate is replayed against a checkout of the formal artifact with
 
 ```text
 python3 verification/verify_golden_return_lean.py \
@@ -257,3 +261,51 @@ python3 verification/verify_<gate>_lean.py \
 `extract_source_closure.py` regenerates a closure inventory from a Lean tree
 the same way.  Neither a report nor an inventory may be edited by hand: the
 verifiers compare them byte for byte.
+
+## What the programs and Lean add to the text
+
+Every theorem is proved in the text.  The programs use exact arithmetic, with no
+floating point, and are independent checks.
+
+- **Arithmetic.** The square-class argument and both specialization propositions
+  rest on Hitchin's incidence calculation and boundary classification, the
+  ramification-cycle calculation, and the displayed equations.  The proof that the
+  six axes form an arc uses one Gram-determinant formula indexed by the triangle
+  sign, so the stored twenty minors are regression data.
+- **Harmonic.** The primary program works over ℚ(√5), separates the reproducing
+  kernel from the normalized spherical Gram matrix, and evaluates the quadratic and
+  cubic moments.  The replay uses a separate dense polynomial representation and
+  checks the Wigner 3j conversion.  The proof needs only the two Petersen relations
+  and one vector fixed by a point stabilizer.
+- **Orientation.** This bundle uses the harmonic certificate only through its
+  pinned digest and exact witness values.
+- **Aligned four-sets.** At seven points every fibre is a complementary pair.
+  Fibres of size up to twelve occur at five and six points.  The seven-point pair of
+  graphs shares a two-graph and an aligned family while the induced four-vertex
+  subgraphs differ on twenty of the thirty-five four-sets, so the aligned hypothesis
+  is strictly weaker than four-hypomorphy of the graph.  The sharpness of the bound
+  seven (`rem:six-point-witness`) and the query bounds
+  (`rem:alignment-query-count`) are proved in the text, are not Lean statements, and
+  are not used in the proof of `thm:aligned-faithfulness`.
+- **Lean proof of the two-graph theorem.** It follows the printed proof except in
+  the last step.  Instead of descending along adjacent seven-sets of the Johnson
+  graph, it places any two triples in one seven-point restriction and calibrates the
+  complement bit against a fixed triple.  The anchor search enters as the existence
+  of an aligned four-set among the twenty tested and the count of those tests, not as
+  a procedure.
+- **Middle-degree complementation.** Lean proves that complementation on the triple
+  basis is set complement and that the sign of a triple is the sign of its
+  concatenation with the increasing complementary triple.  The square identity
+  follows from the parity of two complementary label sums.
+
+The rows `OPER-3` and `OPER-4` of `literature-boundaries.md` give the search
+domains, read depths and access gaps for the exchange-spectrum and two-graph
+statements.  They delimit the novelty claims and are not inputs to a proof.
+
+## Evidence manifest
+
+The paper prints the SHA-256 of `SHA256SUMS` in this directory.  It lists this
+guide, the claim map, the programs, the certificates, the Lean records, the
+formal-companion pin, `ARTIFACT.md` and `literature-boundaries.md`.  It leaves out
+the manuscript, its PDF, and every file that reads or hashes the manuscript.
+`check_manuscript_build.py` checks the list and the printed hash.

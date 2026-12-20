@@ -17,7 +17,7 @@ all: lint clebsch_passages.pdf
 lint:
 	python3 verification/lint_tex_spacing.py clebsch_passages.tex sections
 
-clebsch_passages.pdf: clebsch_passages.tex sections/*.tex
+clebsch_passages.pdf: clebsch_passages.tex sections/*.tex clebsch-series-coda.tex reader-annotations.tex
 	python3 verification/lint_tex_spacing.py clebsch_passages.tex sections
 	$(LATEXMK) $(LATEXMK_FLAGS) clebsch_passages.tex
 

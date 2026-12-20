@@ -1,4 +1,4 @@
-\section{Introduction}
+\section{Introduction}\label{sec:introduction}
 
 Let
 \[
@@ -27,6 +27,7 @@ icosahedral models connect the first two groups and motivate the third.
 Figure~\ref{fig:source-shadow-return} records the marked
 cover--operator--harmonic route.
 
+\ReaderFigure{The source, shadow and return scheme. Hitchin’s cover and the marking datum feed the chosen sheet and sign of the odd generator. From there one arrow leads to six ordered axes with a signed cubic, and then to the four operator shadows. The other leads to ten labelled face axes, and then to the degree-six harmonic return.}%
 \begin{figure}[H]
 \centering
 \resizebox{\linewidth}{!}{%
@@ -129,7 +130,7 @@ The chart is not defined over \(\Q\); Galois conjugation carries it to the
 chart of the conjugate icosahedron.  The fibre over the rational point
 \([xyz]\) is nevertheless a complete reduced fibre with residue algebra
 \(\Q(\sqrt5)\).
-\end{theorem}
+\end{theorem}\uses{eq:branch-cycle}\ReaderCites{HitchinIcosahedron, HitchinBundles, MukaiUmemura}\ReaderPlate{2}
 
 The underlying Galois exchange of the two conjugate icosahedra is classical
 \cite[Section~1.3]{HMSVOuter}.  The theorem identifies its occurrence here
@@ -167,9 +168,9 @@ It is translation-invariant and hence defines
  \bigl((\Q^6/\Q\mathbf1)^*\bigr).
 \]
 Write \(\bigl(C_{\mathfrak m},Z_{\mathfrak m}\bigr)\) for this marked
-conference pair.  Changing the auxiliary representatives by \(a_i\mapsto d_i a_i\)
+conference pair.  \ReaderScope{par:sign-switching}{Changing signs of axis representatives}Changing the auxiliary representatives by \(a_i\mapsto d_i a_i\)
 sends \(C_{\mathfrak m}\) to \(DC_{\mathfrak m}D\) and fixes
-\(Z_{\mathfrak m}\).  The opposite pair is represented by
+\(Z_{\mathfrak m}\)\ReaderScopeEnd.  The opposite pair is represented by
 \((-C_{\mathfrak m},-Z_{\mathfrak m})\).  The sign of the cubic generator
 is retained, so the ordered pair is not projective notation.  Relabelling is
 equivariant only when all labelled objects are transported together; it is
@@ -215,7 +216,7 @@ pair-sum map
 the same relative convention fixes the sign of the degree-six cubic in
 Theorem~\ref{thm:harmonic-main}.  The normalized component alone is not
 asserted to determine \(\mathfrak m\).
-\end{proposition}
+\end{proposition}\uses{thm:arithmetic-main}\ReaderCites{HitchinBundles}
 
 Here \(Z_{\mathfrak m}\) and \(\sigma_3\) are different cubics on spaces of
 dimensions five and four.  The proposition compares their signs relative

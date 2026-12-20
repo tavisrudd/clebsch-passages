@@ -1,12 +1,11 @@
 # Artifact description
 
-This directory is the source and verification artifact for *Hitchin's
-Icosahedral Incidence Double Cover and Operator Realizations of the Clebsch
-Cubic*.
+This directory is the source and verification artifact for *The Clebsch Cubic:
+Hitchin's Icosahedral Double Cover and Conference-Matrix Rigidity*.
 
 The release surface is enumerated in `release_files.json`. It contains the
-manuscript source and PDF, the eight-statement identity, the nine-row trust
-map, three paper-local exact certificate bundles, and the aggregate runner.
+manuscript source and PDF, the statement identity, the trust map, the
+paper-local exact certificate bundles, and the aggregate runner.
 No program in the release surface reads a parent directory or another
 repository subtree.
 
@@ -39,20 +38,20 @@ report are included in `verification/passages_formal.json` and
 Lean as a proof premise.  The supplemental `ClebschGoldenReturn` map and axiom report
 also cover the fixed-conference middle-exterior and commutator-Pfaffian
 mechanisms and the three-vertex signed-matrix square used by the operator
-theorems.  The current-paper map additionally covers the normalized
-aligned-design cut classifier, third-point disambiguation, overlap consistency,
-switching transport, determinant identity, and query polynomial.  The
-higher-order inclusion/Ramsey classification, classical Ramsey and finite-set
-inputs to aligned-design faithfulness, outer-family coherence, oriented
-spectral-block determinants, and the classical six-point quotient remain human proof
-boundaries.
+theorems, together with the coherence of the outer six-family, its
+identification with the coloured-triangle coordinates, the Segre--Igusa polar
+map, and the spectral-block comparison as a Pfaffian.  The current-paper map
+covers the reconstruction of a two-graph on at least seven points from its
+aligned four-sets, up to complement.  The Ramsey exclusion in the printed proof
+of exchange rigidity, the three-by-three determinant form of the spectral-block
+comparison, and the geometry of Hitchin's incidence variety remain human proof
+boundaries.  `verification/README.md` gives the details.
 
 The author is an independent researcher with no institutional affiliation; this
 status, the correspondence address, the ORCID, and the version-independent
 finitegeom DOI are recorded in `.zenodo.json`.  The formal companion is named in `FORMAL_COMPANION.json`, which records the
 repository, the immutable commit, the gate, the axiom audit and the source
 manifest.  That pin is the only place this paper states a companion commit.
-The pinned export matches the complete base formal map but not the supplemental
-`ClebschGoldenReturn` source map, so submission still requires an immutable release
-containing those supplemental sources; no metadata placeholder remains in the
-manuscript.
+The pinned commit contains every source that the three formal maps record, so the
+`ClebschPassages`, `ClebschGoldenReturn` and `FourShadowRecognition` gates can all
+be replayed from a checkout of it.

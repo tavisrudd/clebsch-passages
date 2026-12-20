@@ -1,7 +1,7 @@
 \section{The rational incidence cover}
 \label{sec:cover}
 
-\subsection{The Clebsch chart}
+\subsection{The Clebsch chart}\label{sec:clebsch-chart}\ReaderPartOf{thm:arithmetic-main}
 
 Put \(E=\Q[t]/(t^2-t-1)=\Q(\sqrt5)\), and let
 \[
@@ -34,6 +34,7 @@ is
  y^\circ=\frac15(4,-1,-1,-1,-1),\qquad
  \sigma_3(y^\circ)=\frac4{25}.
 \]
+\ReaderScope{par:spherical-normalization}{Spherical moment normalization}%
 We first make the sextic scale precise.  For a real harmonic cubic \(f\),
 divide Hitchin's symmetric moment operator by \(4\pi\) and write
 \[
@@ -44,7 +45,7 @@ Hitchin applies \(3a_3-4a_1a_2\) to the coefficients of its characteristic
 polynomial
 \(\lambda^3+a_1\lambda^2+a_2\lambda+a_3\).  Normalized spherical moments
 of monomials are rational, so this is a rational sextic polynomial on
-\(H\).  Its zero set is Hitchin's sextic.  We record its irreducibility
+\(H\)\ReaderScopeEnd.  Its zero set is Hitchin's sextic.  We record its irreducibility
 paper-locally.  After complexification, let
 \(S_{\mathbf C}\subset\mathbf P(V_{\mathbf C})\) be the Clebsch diagonal
 cubic surface.  It is smooth, hence irreducible, and
@@ -105,6 +106,7 @@ the unique intersection point is
 The local algebra is an instance of a general pinching construction.
 
 \smallskip
+\ReaderScope{par:quadratic-pinching}{quadratic pinching}%
 \noindent\emph{Quadratic pinching.}\par
 Let \(E/k\) be a separable quadratic field extension, put
 \(A=E[[x_1,\ldots,x_n]]\) with \(n\geq1\), and let \(\mathfrak m\) be its
@@ -129,6 +131,7 @@ forces \(cE\subset k\), hence \(c=0\); conversely
 \(A/R\simeq E/k\) as \(k\)-vector spaces.  Finally
 \(E\otimes_kE\simeq E\times E\); the fibre-product description gives the
 two conjugate branches after completed base change.
+\ReaderScopeEnd
 
 The two projective three-spaces above meet transversely, so the completed
 local ring of \(Z\) is this pinching ring with \(k=\Q\),
@@ -211,7 +214,7 @@ constructed below, the local comparison proves that this morphism carries
 \([xyz]\).
 
 \subsection{Proof of Theorem~\ref{thm:arithmetic-main}}
-\label{sec:arithmetic-main-proof}
+\label{sec:arithmetic-main-proof}\uses{eq:branch-cycle}\ReaderCites{HitchinIcosahedron, HitchinBundles}\ReaderPartOf{thm:arithmetic-main}
 
 Hitchin realizes the Mukai--Umemura threefold as the zero locus of the
 three skew forms on \(\operatorname{Gr}(3,H)\).  The top Chern number of
@@ -294,7 +297,8 @@ The fibre over \([xyz]\) is the model case announced in the introduction: its
 residue algebra will determine the constant twist of the global quadratic
 field.  The first step below is an instance of a standard descent fact for quadratic
 covers, which we isolate because it is the reason that a single arithmetic
-fibre pins down a global twist.  Let \(X\) be a normal, geometrically integral
+fibre pins down a global twist.  \ReaderScope{par:descent-lemma}{the descent fact for quadratic covers}%
+Let \(X\) be a normal, geometrically integral
 variety over a field \(k\) of characteristic not two, with
 \(H^0(X,\mathcal O_X)=k\) and divisor class group free of two-torsion.
 Let \(\mathcal L\) be a line bundle, let \(J\) be a nonzero section of
@@ -324,6 +328,7 @@ Specialization at \(x\) then evaluates \(c\,[J(x)]\).  The point of the
 statement is its last clause: one unramified rational point at which the
 branch section takes a square value, and whose fibre is a quadratic field,
 reconstructs every rational quadratic twist with the given branch divisor.
+\ReaderScopeEnd
 The comparison carried out below supplies exactly that square value, since
 \(J_0(xyz)=(16/25)^2\).
 
@@ -391,6 +396,7 @@ the generic square class at the point is legitimate: the point lies in the
 finite etale locus and the change from \(j_s\) to \(j_e\) is a unit square
 there.
 
+\ReaderScope{par:stein-algebra}{the Stein algebra}%
 \emph{The Stein algebra.}
 The quadratic field involution extends to the normalization \(\mathcal N\).
 If \(f:\mathcal N\to\mathbf P(H)\), then, since \(2\) is invertible,
@@ -428,6 +434,7 @@ the exact algebra
 After Hitchin's scale for \(J_0\) and an isomorphism
 \(\mathcal M\simeq\mathcal O(-3)\) giving multiplication \(5J_0\) are
 fixed, the remaining choices differ by \(z\mapsto-z\), the deck involution.
+\ReaderScopeEnd
 Thus the equation used on the Clebsch chart below is an equation of finite
 algebras, not only of their function fields.
 
