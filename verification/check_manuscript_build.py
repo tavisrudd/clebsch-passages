@@ -75,7 +75,9 @@ def check_evidence_hash() -> None:
         path = PAPER / name
         if not path.is_file():
             fail(f"evidence file is missing: {name}")
-        if hashlib.sha256(path.read_bytes()).hexdigest() != recorded:
+        # Commands are recorded as they read from the root of the paper's own repository.
+        data = path.read_bytes().replace(b"papers/" + PAPER.name.encode() + b"/", b"")
+        if hashlib.sha256(data).hexdigest() != recorded:
             fail(f"{name} differs from the evidence manifest")
     expected = hashlib.sha256(EVIDENCE_MANIFEST.read_bytes()).hexdigest()
     printed = [
