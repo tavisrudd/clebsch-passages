@@ -8,12 +8,12 @@
     "sections/02-orientation-cover.tex": "cd33bef882a3f5efffbe439d57f716559a0e9b3c723d559e8e42df509f730c1c",
     "sections/03-marked-sheet-transport.tex": "76e1ef777064c488a3580b160888382755a54f34f776211996196346a4ae5a8f",
     "sections/04-arithmetic-specialization.tex": "8790596ceaa9c5b9310af4ff7612d0067d7a9ad4b544c25a68f97b543661e5b0",
-    "sections/05-conference-operator.tex": "18471a3b7cd3db35b84678bbdfc1e7b651fffaf255295f5ab75e47929e03a108",
+    "sections/05-conference-operator.tex": "ec02bda800e0a59fee53020e0d306c5f80d29a112a3ba54d3f436b305921bec6",
     "sections/05-harmonic-realization.tex": "b7b179162636c5701bc9edca381818a0d8c0971642063edfb137aeb997d78251",
     "sections/09-conclusion.tex": "6d1c8b9fc5cbc1269d6d8ebeecf749ab8af726722882879d695067c056c0e51d",
     "sections/09-programme-coda.tex": "bbbe2f2fe37dc99add3a90c17f6d921d5431fb436135aadd6fd04827369575d7",
     "sections/07-marking-ambiguities.tex": "c3c61ac68747a3d5fe7f0f17e99940e219adee6691e2e323bf9c19bfb0396a79",
-    "sections/08-verification.tex": "eb7c7b82d21919757cdd240be88afe96722d315d092699bc0b2ca787b760f290",
+    "sections/08-verification.tex": "15f69797b7c20f514d5fb3501c53321c7612db618c37961225787d99a008e573",
     "sections/10-references.tex": "7e19ce7a2e0bbaa6729e3e640ae5ed945a0e807a3bcb2292108f283af33284eb"
   },
   "statement_count": 11,
@@ -77,7 +77,7 @@
       "environment": "theorem",
       "title": "Rigidity at the conference representative",
       "source": "sections/05-conference-operator.tex",
-      "source_line": 405,
+      "source_line": 404,
       "sha256": "b75fc2b8fc3ee12332f9280842a3ec3ddce92d47db6cb84ef8fa561240321081",
       "tex": "\\begin{theorem}[Rigidity at the conference representative]\n\\label{thm:conference-equality-rigidity}\nThe twenty functions \\(F_S=h_S-4\\tau_S\\) have Jacobian of rank fourteen at\n\\(C\\), with kernel the scaling line \\(\\mathbf R\\,C\\).  Near \\(C\\) the locus\n\\(X_{+1}\\) is therefore exactly that line, and the same holds for\n\\(h_S+4\\tau_S\\) near every odd signed-permutation image of \\(C\\), the\nrepresentatives that reverse the orientation of the signed label space.\n\\end{theorem}"
     },
@@ -86,7 +86,7 @@
       "environment": "proposition",
       "title": "Nonsingular complementary minors",
       "source": "sections/05-conference-operator.tex",
-      "source_line": 554,
+      "source_line": 553,
       "sha256": "ea4f03b3317a8e558556eb24ef90af8b843312088a4bbdde20e842cb47a53335",
       "tex": "\\begin{proposition}[Nonsingular complementary minors]\n\\label{prop:nonsingular-complementary-minors}\nLet \\(A\\) be symmetric of order six with zero diagonal and every off-diagonal\nentry \\(\\pm1\\).  Then \\(A^2=5I\\) if and only if \\(\\det A[S^c,S]\\ne0\\) for every\n\\(3\\)-subset \\(S\\), and in that case every one of those twenty determinants is\n\\(\\pm4\\).\n\\end{proposition}"
     },
@@ -95,7 +95,7 @@
       "environment": "theorem",
       "title": "Balanced exchange rigidity",
       "source": "sections/05-conference-operator.tex",
-      "source_line": 649,
+      "source_line": 648,
       "sha256": "8db1d1d4a438052ec1bc1af41686716f8f2832b86900159762882f278b6dc5a5",
       "tex": "\\begin{theorem}[Balanced exchange rigidity]\n\\label{thm:balanced-exchange-rigidity}\nWith the notation above,\n\\[\n \\Spec(H_Y)=\\Spec\\!\\left(\\frac1qRR^{\\mathsf T}\\right)\n =\\left\\{1-\\frac{\\alpha_1^2}{q},\\ldots,\n          1-\\frac{\\alpha_d^2}{q}\\right\\},\n\\]\nwhere \\(\\alpha_1,\\ldots,\\alpha_d\\) are the eigenvalues of \\(A\\).  The\nspectrum is independent of the balanced half \\(Y\\) if and only if\n\\(d\\leq3\\).  Thus order six is the unique nontrivial realized symmetric\nconference order with this property, and its exchange spectrum is\n\\[\n \\left\\{\\frac15,\\frac45,\\frac45\\right\\}.\n\\]\n\nFor a four-set \\(K\\), let \\(w(K)\\) be the sum of its three signed\nHamilton-cycle products.  Call \\(K\\) \\emph{aligned} if \\(w(K)=3\\); in\nstandard two-graph terminology this is the union of the coherent and\nincoherent four-set types.  Let \\(c_Y\\) count the aligned four-sets in\n\\(Y\\).  Then\n\\[\n \\operatorname{tr}(H_Y)=\\frac{d^2}{q},\\qquad\n \\operatorname{tr}(H_Y^2)=\\frac{F_d+32c_Y}{q^2},\n\\]\nwhere\n\\[\n F_d=dq^2-2qd(d-1)+d(d-1)+12\\binom d3-8\\binom d4.\n\\]\nHence the first exchange moment is universal, whereas the second is\ncut-independent exactly in the stated small orders.\n\\end{theorem}"
     },
@@ -104,7 +104,7 @@
       "environment": "theorem",
       "title": "Aligned-design faithfulness",
       "source": "sections/05-conference-operator.tex",
-      "source_line": 805,
+      "source_line": 804,
       "sha256": "b4b9a9af3749dd555187abb79c792e6818326402612ab3428d4f4de881615da6",
       "tex": "\\begin{theorem}[Aligned-design faithfulness]\n\\label{thm:aligned-faithfulness}\nIf \\(|V|\\geq7\\), then \\(\\mathcal A(\\tau)\\) determines \\(\\tau\\) up to\ncomplement, and seven is the least bound with this property.\n\nFor a symmetric conference matrix of order \\(n\\geq10\\), its marked family of\nprincipal four-subsets with determinant \\(-3\\), which is the design of\nGreaves and Suda \\cite[Table~1 and Example~2.3]{GreavesSuda}, therefore\ndetermines its signing up to diagonal switching and global negation.  After\none aligned four-set \\(Q\\) is known, the\n\\[\n 1+4(n-4)+6\\binom{n-4}{2}=3n^2-23n+45\n\\]\ntests on four-sets meeting \\(Q\\) in at least two points suffice, and the\ndecoder in the proof uses exactly this many.  An aligned anchor is found\ndeterministically with at most twenty tests.  Each of those queries reads one\nbit, whether a single fourth-order principal minor equals \\(-3\\); the\nreconstruction consumes no minor value and no minor of any other order.\nOne calibrated triangle product selects between \\(C\\) and \\(-C\\).\n\\end{theorem}"
     },

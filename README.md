@@ -85,8 +85,6 @@ The conjugate configurations, triangle cubic and switching rigidity. Read the [p
 - `clebsch_passages.tex`: manuscript driver.
 - `sections/`: one file for each mathematical stage.
 - `ARTIFACT.md`: stable artifact description and trust boundary.
-- `literature-boundaries.md`: claim-level proof, precedence, and wording
-  boundary.
 - `release_files.json`: public packaging allowlist.
 - `verification/trust_manifest.json`: claim/evidence/status ledger.
 - `verification/statement_identity.json`: frozen theorem surface.

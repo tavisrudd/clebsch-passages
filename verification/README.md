@@ -298,14 +298,10 @@ floating point, and are independent checks.
   concatenation with the increasing complementary triple.  The square identity
   follows from the parity of two complementary label sums.
 
-The rows `OPER-3` and `OPER-4` of `literature-boundaries.md` give the search
-domains, read depths and access gaps for the exchange-spectrum and two-graph
-statements.  They delimit the novelty claims and are not inputs to a proof.
-
 ## Evidence manifest
 
 The paper prints the SHA-256 of `SHA256SUMS` in this directory.  It lists this
 guide, the claim map, the programs, the certificates, the Lean records, the
-formal-companion pin, `ARTIFACT.md` and `literature-boundaries.md`.  It leaves out
+formal-companion pin and `ARTIFACT.md`.  It leaves out
 the manuscript, its PDF, and every file that reads or hashes the manuscript.
 `check_manuscript_build.py` checks the list and the printed hash.
